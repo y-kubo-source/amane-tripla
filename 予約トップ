@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AMANE RESORT SEIKAI tripla UI Mockup</title>
+<style>
+:root{
+--white:#ffffff;
+--soft:#f8f7f4;
+--koki:#2A4073;
+--gold:#C9A86A;
+--line:#e5e0d8;
+--text:#253044;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--text);font-family:Avenir Next,Inter,Helvetica Neue,Arial,sans-serif;letter-spacing:.02em}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;background:var(--white)}
+.hero{position:relative}
+.hero img{width:100%}
+.scroll{font-size:11px;letter-spacing:.22em;text-align:center;color:var(--koki);padding:22px 0 10px}
+.section{padding:68px 40px}
+.section.soft{background:var(--soft)}
+.eyebrow{font-size:12px;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;margin:0 0 12px;text-align:center}
+h1,h2,h3,p{margin:0}
+h2{font-weight:400;color:var(--koki);font-size:30px;letter-spacing:.08em;text-align:center;margin-bottom:34px}
+.jp{font-family:'Yu Mincho','YuMincho','Hiragino Mincho ProN',serif;letter-spacing:.08em;font-weight:400}
+.collections{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);transition:.25s ease;min-height:100%}
+.card:hover{transform:translateY(-3px);border-color:var(--koki)}
+.card.amane{border-color:var(--gold)}
+.card-img{aspect-ratio:4/3;overflow:hidden;background:#eee}
+.card-img img{width:100%;height:100%;object-fit:cover}
+.card-body{padding:18px 16px 16px}
+.label{font-size:11px;letter-spacing:.2em;color:var(--gold);margin-bottom:8px;text-transform:uppercase}
+.card-title{font-size:17px;font-weight:400;color:var(--koki);letter-spacing:.08em;margin-bottom:6px}
+.card-copy{font-size:13px;color:#4a5364;line-height:1.7;margin-bottom:12px}
+.view{font-size:12px;letter-spacing:.14em;color:var(--koki)}
+.goldline{width:36px;height:1px;background:var(--gold);margin:12px 0}
+.experiences{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.exp{padding:22px 18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+.exp h3{font-size:18px;font-weight:400;color:var(--koki);letter-spacing:.08em;margin-bottom:8px}
+.exp p{font-family:'Yu Mincho','YuMincho','Hiragino Mincho ProN',serif;font-size:13px;line-height:1.8;color:#4d5667}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:center;max-width:900px;margin:0 auto}
+.benefit{padding:26px 18px;background:#fff;border:1px solid var(--line)}
+.benefit h3{font-size:17px;font-weight:400;color:var(--koki);letter-spacing:.1em;margin-bottom:8px}
+.benefit p{font-family:'Yu Mincho','YuMincho','Hiragino Mincho ProN',serif;font-size:13px;line-height:1.8;color:#4d5667}
+.info{max-width:900px;margin:0 auto;border-top:1px solid var(--line)}
+.info-row{display:grid;grid-template-columns:220px 1fr;border-bottom:1px solid var(--line);padding:18px 0;gap:28px}
+.info-title{color:var(--koki);letter-spacing:.1em;font-size:14px}
+.info-text{font-family:'Yu Mincho','YuMincho','Hiragino Mincho ProN',serif;font-size:13px;line-height:1.8;color:#4d5667}
+.searchbox{max-width:920px;margin:0 auto;border:1px solid var(--line);padding:24px;background:#fff;display:grid;grid-template-columns:1.2fr 1fr 1fr auto;gap:16px;align-items:end}
+.field span{display:block;font-size:11px;letter-spacing:.18em;color:var(--gold);margin-bottom:8px;text-transform:uppercase}
+.field div{font-size:17px;color:var(--koki);border-bottom:1px solid var(--line);padding-bottom:8px}
+.searchbtn{border:1px solid var(--koki);color:var(--koki);padding:13px 24px;font-size:13px;letter-spacing:.16em;white-space:nowrap;text-align:center}
+.footer{padding:36px;text-align:center;color:var(--koki);font-size:12px;letter-spacing:.2em}
+@media(max-width:900px){.section{padding:52px 22px}.collections{grid-template-columns:repeat(2,1fr)}.experiences{grid-template-columns:repeat(2,1fr)}.benefits{grid-template-columns:1fr}.searchbox{grid-template-columns:1fr}.info-row{grid-template-columns:1fr;gap:6px}h2{font-size:24px}.card-body{padding:15px 12px}.card-title{font-size:15px}.card-copy{font-size:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<section class="hero">
+<img src="https://amane-resort.com/wp/wp-content/uploads/2026/07/ae7b7f23538a30d4d88831542f41ade3.png" alt="White Time">
+</section>
+<div class="scroll">SCROLL<br>↓</div>
+<section class="section">
+<p class="eyebrow">Discover</p>
+<h2>Stay Collections</h2>
+<div class="collections">
+<div class="card amane">
+<div class="card-img"><img src="https://amane-resort.com/wp/wp-content/uploads/2026/07/2608a7f373363a3debb436255dabb11a.png" alt="AMANE Collection"></div>
+<div class="card-body">
+<p class="label">Coming Soon</p>
+<h3 class="card-title">AMANE Collection</h3>
+<div class="goldline"></div>
+<p class="card-copy">The Signature Stay<br>2026.08 A New Chapter Begins.</p>
+<p class="view">VIEW →</p>
+</div>
+</div>
+<div class="card">
+<div class="card-img"><img src="https://amane-resort.com/wp/wp-content/uploads/2026/07/7e260b557b7206f52d0fa941a9693aa1.png" alt="Pool Collection"></div>
+<div class="card-body">
+<h3 class="card-title">Pool Collection</h3>
+<p class="card-copy">Private Water</p>
+<p class="view">VIEW →</p>
+</div>
+</div>
+<div class="card">
+<div class="card-img"><img src="https://amane-resort.com/wp/wp-content/uploads/2026/07/bb100c46faab32bd4961508ed37b66ad.png" alt="Terrace Collection"></div>
+<div class="card-body">
+<h3 class="card-title">Terrace Collection</h3>
+<p class="card-copy">Open to the Sea</p>
+<p class="view">VIEW →</p>
+</div>
+</div>
+<div class="card">
+<div class="card-img"><img src="https://amane-resort.com/wp/wp-content/uploads/2026/07/b3082979edb820823b3514a535d5be65.png" alt="Hanare Collection"></div>
+<div class="card-body">
+<h3 class="card-title">Hanare Collection</h3>
+<p class="card-copy">Quietly Yours</p>
+<p class="view">VIEW →</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section soft">
+<p class="eyebrow">Experience</p>
+<h2>Stay Experiences</h2>
+<div class="experiences">
+<div class="exp"><h3>Seasonal</h3><p>旬の味覚と温泉を愉しむ、季節の基本プラン。</p></div>
+<div class="exp"><h3>Dining</h3><p>日本料理・フレンチなど、食を目的に選ぶ滞在。</p></div>
+<div class="exp"><h3>Anniversary</h3><p>大切な日を静かに祝う、記念日のための時間。</p></div>
+<div class="exp"><h3>Official</h3><p>公式サイトだけで出会える、特別なご提案。</p></div>
+</div>
+</section>
+<section class="section">
+<p class="eyebrow">Direct Booking</p>
+<h2>Why Book Direct</h2>
+<div class="benefits">
+<div class="benefit"><h3>Best Rate</h3><p>公式サイトならではの最適な料金をご案内します。</p></div>
+<div class="benefit"><h3>Official Plans</h3><p>季節や館内体験に合わせた限定プランをご用意。</p></div>
+<div class="benefit"><h3>Flexible Booking</h3><p>ご予約内容の確認・変更もスムーズで安心です。</p></div>
+</div>
+</section>
+<section class="section soft">
+<p class="eyebrow">Guide</p>
+<h2>Before Your Stay</h2>
+<div class="info">
+<div class="info-row"><div class="info-title">Check-in</div><div class="info-text">チェックイン 15:00 / チェックアウト 11:00</div></div>
+<div class="info-row"><div class="info-title">Payment</div><div class="info-text">現地決済でクレジットカードをご利用の場合、暗証番号が必要となる場合がございます。</div></div>
+<div class="info-row"><div class="info-title">Voucher</div><div class="info-text">宿泊券・補助券・紙クーポンをご利用の場合は「現地決済」をお選びください。</div></div>
+<div class="info-row"><div class="info-title">Children</div><div class="info-text">0才〜3才のお子様は人数入力不要です。4才〜6才は食事・布団の有無に応じてご入力ください。</div></div>
+</div>
+</section>
+<section class="section">
+<p class="eyebrow">Booking</p>
+<h2>Search Your Stay</h2>
+<div class="searchbox">
+<div class="field"><span>Stay</span><div>2026.08.02 - 2026.08.03</div></div>
+<div class="field"><span>Guests</span><div>2 Adults</div></div>
+<div class="field"><span>Rooms</span><div>1 Room</div></div>
+<div class="searchbtn">SEARCH →</div>
+</div>
+</section>
+<div class="footer">AMANE RESORT SEIKAI / TRIPLA UI MOCKUP</div>
+</div>
+</body>
+</html>
